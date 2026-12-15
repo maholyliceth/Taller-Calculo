@@ -10,7 +10,7 @@ Quijije Zambrano Willian Xavier.
 
 Asignatura: Cálculo Numérico
 
-Docente: Joan Saltos
+Docente: Ing Joan Saltos
 
 Fecha: 15/12/25
 
