@@ -3,9 +3,9 @@ Taller de Cálculo Numerico Numérico - Método de Newton
 Este repositorio contiene el desarrollo práctico correspondiente al taller de la asignatura de Cálculo Numérico, enfocado en la implementación computacional del método numérico de Newton-Raphson.
 
 Autores: 
-Bravo Vaca Maholy Liceth
-García Gracia Jordy Aaron
-Quijije Zambrano Willian Xavier
+Bravo Vaca Maholy Liceth,
+García Gracia Jordy Aaron,
+Quijije Zambrano Willian Xavier.
 
 
 Asignatura: Cálculo Numérico
